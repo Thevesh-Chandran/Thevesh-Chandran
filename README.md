@@ -1,61 +1,90 @@
-<p align="center">
-  <img src="assets/hero.svg" width="1200" alt="Thevesh Chandran, Data Analytics undergraduate at Sunway University. Seeking an internship from January 2027.">
-</p>
+<p align="center"><img src="assets/hero.svg" width="1200" alt="Thevesh Chandran — Data Analytics undergraduate, seeking an internship from January 2027"></p>
 
 <p align="center">
-  <a href="#selected-work">Selected work</a> ·
-  <a href="#hackathons-and-team-projects">Hackathons</a> ·
-  <a href="#toolkit">Toolkit</a> ·
-  <a href="#contact">Contact</a>
+  <a href="https://www.linkedin.com/in/theveshchandran/"><img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-91e5bd?style=for-the-badge" alt="Connect on LinkedIn"></a>
+  <a href="#selected-work"><img src="https://img.shields.io/badge/EXPLORE-My_Work-9ebddd?style=for-the-badge" alt="Explore my work"></a>
 </p>
+
+<p align="center"><a href="#about-me">About</a> · <a href="#selected-work">Selected work</a> · <a href="#hackathons--team-projects">Hackathons & team projects</a> · <a href="#my-toolkit">Toolkit</a> · <a href="#lets-connect">Contact</a></p>
 
 ## About me
 
-I'm a third-year **Bachelor of Information Systems (Honours) (Data Analytics)** student at **Sunway University** with a **3.92 CGPA**. My coursework covers data cleaning, exploratory analysis, visualisation, predictive modelling and model evaluation. Teaching, administration and student representation have helped me learn to listen and explain ideas clearly.
+Hi, I'm Thevesh. I'm a third-year **Bachelor of Information Systems (Honours) (Data Analytics)** student at **Sunway University**, with a **3.92 CGPA**.
 
-**Seeking an internship from January 2027** in data analytics, data science, data engineering or business analysis.
+I like finding the story in data and turning it into something useful. My projects have taken me from analysing millions of flight records to comparing databases and building a weather-aware analytics capstone for pest-control operations.
+
+My coursework covers data cleaning, exploratory analysis, visualisation, predictive modelling and model evaluation. Teaching, administration and student representation have helped me listen and explain ideas clearly.
+
+**Looking for an internship from January 2027** in data analytics, data science, data engineering or business analysis.
 
 ## Selected work
 
-### [US Flight Delay Analysis](https://github.com/Thevesh-Chandran/ist3134-flight-delay-analysis)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>US Flight Delay Analysis</h3>
+<p><strong>7.08 million US flight records</strong></p>
+<p>Analysed arrival delays and verified that PySpark on EMR and Pandas on EC2 produced matching outputs.</p>
+<p><code>Python</code> <code>PySpark</code> <code>AWS</code></p>
+<a href="https://github.com/Thevesh-Chandran/ist3134-flight-delay-analysis"><strong>View analysis&nbsp;→</strong></a>
+</td>
+<td width="50%" valign="top">
+<h3>Nomobug Analytics</h3>
+<p><strong>Ongoing capstone project</strong></p>
+<p>Combining operational and weather data for pest-control decisions. I'm currently integrating data sources and developing the pipeline.</p>
+<p><code>Data engineering</code> <code>Python</code> <code>SQL</code></p>
+<a href="https://github.com/Thevesh-Chandran/Capstone-Project-x-Nomobug"><strong>View capstone&nbsp;→</strong></a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>MongoDB vs CockroachDB</h3>
+<p><strong>100,000 sales records</strong></p>
+<p>Compared database performance, scaling and transaction behaviour using the same dataset.</p>
+<p><code>MongoDB</code> <code>CockroachDB</code> <code>Python</code></p>
+<a href="https://github.com/Thevesh-Chandran/Database-Management-Systems-Final-Report"><strong>View experiments&nbsp;→</strong></a>
+</td>
+</tr>
+</table>
 
-Analysed arrival delays across **7.08 million US flight records**. Compared PySpark on Amazon EMR with Pandas on EC2 and verified that both produced matching analytical outputs.
+## Hackathons & Team Projects
 
-`Python` · `PySpark` · `AWS`
+Projects, competitions and hands-on challenges completed with teammates. UniGuide and the Service Desk Command Center are hosted in a teammate's repositories, where I'm a collaborator.
 
-### [Nomobug Analytics](https://github.com/Thevesh-Chandran/Capstone-Project-x-Nomobug)
+| Project | Result |
+| --- | --- |
+| [**UniGuide**](https://github.com/ZenBen5173/uniguide)<br>An AI workflow assistant that helps students navigate university procedures with source-backed guidance. | **2nd Runner-Up**<br>UMHackathon 2026 |
+| [**Service Desk Command Center**](https://github.com/ZenBen5173/service-desk-command-center)<br>A command centre for recurring support issues, risk visibility and human review, with agents running on Supervity Auto. | **3rd Place, Customer Support Track**<br>AutoPilot Asia 2026 |
+| [**Swytch**](https://github.com/Thevesh-Chandran/Breaking-Bad-payhack)<br>A Flutter prototype exploring payment modes, transfers and rewards through demonstration interfaces. | **Semifinalist**<br>Pay Hack |
 
-My ongoing capstone brings together operational and weather data for pest-control decisions. I'm currently integrating data sources and developing the pipeline.
+### 1st Place · Google Data Center Student Hackathon Workshop 2026
 
-`Data engineering` · `Python` · `SQL`
+At Google KL, our five-person team assembled a functional server, terminated an Ethernet cable with an RJ45 connector, verified the server and network connection, and completed CTF-style challenges using Linux.
 
-### [MongoDB vs CockroachDB](https://github.com/Thevesh-Chandran/Database-Management-Systems-Final-Report)
+`Linux` · `Server Hardware` · `Networking` · `RJ45` · `Troubleshooting`
 
-Used **100,000 sales records** to investigate database performance, scaling and transaction behaviour.
+### 1st Place · AI VideoHackathon KL 2026
 
-`MongoDB` · `CockroachDB` · `Python`
+Team Git Outta Here created an AI short film centred on Malaysia's National Monument. That experience taught me how much a good story matters when you're working with new tools.
 
-## Hackathons and team projects
+### Lumie World
 
-- **1st Place · Google Data Center Student Hackathon Workshop 2026.** At Google KL, our five-person team assembled a server, terminated an Ethernet cable with an RJ45 connector, tested connectivity and completed Linux CTF challenges.
-- **1st Place · AI VideoHackathon KL 2026.** Team Git Outta Here created an AI short film about Malaysia's National Monument.
-- **2nd Runner-Up · UMHackathon 2026.** [UniGuide](https://github.com/ZenBen5173/uniguide) is an AI workflow assistant that helps students navigate university procedures with source-backed guidance.
-- **3rd Place, Customer Support Track · AutoPilot Asia 2026.** [Service Desk Command Center](https://github.com/ZenBen5173/service-desk-command-center) surfaces recurring support issues and risks for human review, with agents running on Supervity Auto.
-- **Semifinalist · Pay Hack.** [Swytch](https://github.com/Thevesh-Chandran/Breaking-Bad-payhack) is a Flutter prototype for payment modes, transfers and rewards.
-- **[Lumie World](https://github.com/Thevesh-Chandran/Lumie-World)** is a language-learning prototype with character conversations, personalised learning, rewards and speech playback. Built with Python, Streamlit and AWS.
+[**Lumie World**](https://github.com/Thevesh-Chandran/Lumie-World) is a language-learning prototype with character conversations, personalised learning, rewards and speech playback.
 
-I'm a collaborator on UniGuide and Service Desk Command Center, which are hosted in a teammate's repositories.
+`Python` · `Streamlit` · `AWS`
 
-## Toolkit
+## My toolkit
 
 | Area | Tools |
-| --- | --- |
-| Programming and analysis | Python, SQL, SAS, Excel, Pandas, NumPy |
-| Visualisation | Power BI, Matplotlib |
-| Machine learning | scikit-learn |
-| Data platforms | PySpark, AWS, BigQuery |
-| Development | Git, GitHub, VS Code, Google Colab |
+|---|---|
+| Programming & analysis | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" height="28"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL" height="28"> <img src="https://img.shields.io/badge/SAS-007CC2?style=flat" alt="SAS" height="28"> <img src="https://img.shields.io/badge/Excel-217346?style=flat" alt="Excel" height="28"> <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" height="28"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" height="28"> |
+| Visualisation | <img src="https://img.shields.io/badge/Power%20BI-D6A900?style=flat" alt="Power BI" height="28"> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" alt="Matplotlib" height="28"> |
+| Machine learning | <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn" height="28"> |
+| Data platforms | <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white" alt="PySpark" height="28"> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat" alt="AWS" height="28"> <img src="https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=googlebigquery&logoColor=white" alt="BigQuery" height="28"> |
+| Development | <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" height="28"> <img src="https://img.shields.io/badge/GitHub-24292E?style=flat&logo=github&logoColor=white" alt="GitHub" height="28"> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat" alt="VS Code" height="28"> <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white" alt="Google Colab" height="28"> |
 
-## Contact
+## Let's connect
 
-**[Connect with me on LinkedIn](https://www.linkedin.com/in/theveshchandran/)**
+I'm interested in opportunities where I can work with real data, contribute to a team and keep developing my skills.
+
+**[Connect with me on LinkedIn →](https://www.linkedin.com/in/theveshchandran/)**
